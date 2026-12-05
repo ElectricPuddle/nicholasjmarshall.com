@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-11-20
+## 2026-12-05
 
 - Improved the site-content skill with an outcome-focused interview, publication-safety checks, and an approval step before edits.
 - Updated the product brief and README to describe and locate the skill.

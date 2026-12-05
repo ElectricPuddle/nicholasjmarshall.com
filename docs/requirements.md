@@ -1,6 +1,6 @@
 # Requirements and test mapping
 
-Last reviewed: 2026-11-17
+Last reviewed: 2026-12-05
 
 This file contains the formal requirements and test mapping formerly kept in the product brief. The brief now points here for the detailed tracking and validation notes.
 
@@ -30,7 +30,7 @@ Note: this site uses dev-only test tooling only; it is not a build step and neve
 | NFR-5 | Lighthouse 95+, WCAG 2.2 AA target, valid HTML, meta and Open Graph | `tests/browser/accessibility.spec.mjs`, `tests/browser/keyboard.spec.mjs`, `.htmlvalidate.json` | Accessibility judgment review |
 | NFR-6 | Privacy: no cookies, no stored visitor data | `tests/static/privacy.test.mjs` | none |
 | NFR-7 | Content is easy to update daily | `tests/static/content.test.mjs` | Walk-through: can a fresh update prompt add a role correctly? |
-| NFR-8 | Supporting docs stay current with every change | Manual review and repo policy check; docs are updated in the same change | Diff review: do the product brief, requirements table and CONTENT.md still match the change? |
+| NFR-8 | Supporting docs stay current with every change | Manual review; update affected docs in the same change | Diff review: do the product brief, requirements table and CONTENT.md still match the change? |
 
 ## Change log
 
@@ -38,3 +38,4 @@ Note: this site uses dev-only test tooling only; it is not a build step and neve
 |---|---|
 | 2026-11-13 | Initial requirement split from the product brief into a dedicated requirements file and scaffolded site docs. |
 | 2026-11-17 | Added the static and browser test suite, documented the dev-only tooling rule, and mapped the requirement checks to the real test files. |
+| 2026-12-05 | Corrected the NFR-8 test mapping to reflect its manual documentation review. |
