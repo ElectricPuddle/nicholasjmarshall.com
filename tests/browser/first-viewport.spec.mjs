@@ -13,10 +13,10 @@ test('Home content is visible without scrolling on mobile', async ({ page }) => 
   await expect(page.locator('h1')).toBeVisible();
   await expect(page.locator('.lead')).toBeVisible();
   await expect(page.locator('.button.primary')).toBeVisible();
-  await expect(page.locator('a[href^="mailto:"]')).toBeVisible();
+  await expect(page.locator('.cta-group a[href^="mailto:"]')).toBeVisible();
 
   expect(await isFullyInsideViewport(page, 'h1')).toBeTruthy();
   expect(await isFullyInsideViewport(page, '.lead')).toBeTruthy();
   expect(await isFullyInsideViewport(page, '.button.primary')).toBeTruthy();
-  expect(await isFullyInsideViewport(page, 'a[href^="mailto:"]')).toBeTruthy();
+  expect(await isFullyInsideViewport(page, '.cta-group a[href^="mailto:"]')).toBeTruthy();
 });

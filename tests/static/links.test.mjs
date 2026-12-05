@@ -58,3 +58,12 @@ test('All internal href and src values resolve correctly', () => {
     });
   }
 });
+
+test('Home includes a clearly marked LinkedIn placeholder link', () => {
+  const html = readFileSync(path.join(repoRoot, 'index.html'), 'utf8');
+  const $ = cheerio.load(html);
+  const linkedin = $('a[href="https://www.linkedin.com/in/"]');
+
+  assert.equal(linkedin.length, 1, 'Home must include one LinkedIn link');
+  assert.match(linkedin.text(), /\[PLACEHOLDER\]/, 'The LinkedIn profile URL must remain clearly marked as a placeholder');
+});

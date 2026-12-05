@@ -8,8 +8,14 @@
   --color-muted: #8491a3;
   --color-warm-white: #f8f4ec;
   --color-gold: #d6aa55;
+  --color-gold-hover: #e2bc70;
   --color-white: #ffffff;
   --color-border: rgba(190, 205, 230, 0.18);
+  --color-blue-glow: rgba(120, 150, 194, 0.14);
+  --color-blue-outline: rgba(120, 150, 194, 0.12);
+  --color-surface-overlay: rgba(13, 21, 35, 0.48);
+  --color-gold-wash: rgba(214, 170, 85, 0.12);
+  --color-gold-outline: rgba(214, 170, 85, 0.35);
   --shadow-soft: 0 1.25rem 3.5rem rgba(0, 0, 0, 0.24);
   --max-content-width: 76rem;
 }
@@ -168,7 +174,7 @@ select:focus,
   overflow: hidden;
   padding: 7.5rem 0 5rem;
   background:
-    radial-gradient(circle at 78% 42%, rgba(120, 150, 194, 0.14), transparent 22rem),
+    radial-gradient(circle at 78% 42%, var(--color-blue-glow), transparent 22rem),
     linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-mid) 100%);
 }
 
@@ -178,7 +184,7 @@ select:focus,
   position: absolute;
   width: 38rem;
   height: 38rem;
-  border: 1px solid rgba(120, 150, 194, 0.12);
+  border: 1px solid var(--color-blue-outline);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -272,14 +278,14 @@ h2 {
 
 .primary:hover,
 .primary:focus-visible {
-  background: #e2bc70;
+  background: var(--color-gold-hover);
   color: var(--color-navy);
 }
 
 .secondary {
   color: var(--color-text);
   border: 1px solid var(--color-border);
-  background: rgba(13, 21, 35, 0.48);
+  background: var(--color-surface-overlay);
 }
 
 .cta-group {
@@ -314,9 +320,9 @@ h2 {
   position: absolute;
   inset: auto -1rem -1rem 35%;
   height: 30%;
-  background: linear-gradient(135deg, transparent, rgba(214, 170, 85, 0.12));
-  border-right: 1px solid rgba(214, 170, 85, 0.35);
-  border-bottom: 1px solid rgba(214, 170, 85, 0.35);
+  background: linear-gradient(135deg, transparent, var(--color-gold-wash));
+  border-right: 1px solid var(--color-gold-outline);
+  border-bottom: 1px solid var(--color-gold-outline);
   border-radius: 1.25rem;
   z-index: -1;
 }
