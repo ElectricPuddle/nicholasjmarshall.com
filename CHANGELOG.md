@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 - Restored the required Home LinkedIn link with a marked placeholder, documented the editable Home content blocks, moved redesign colors into CSS design tokens, and fixed accessibility and CTA test issues exposed by the redesign.
+- Improved the site-content skill with an outcome-focused interview, publication-safety checks, and an approval step before edits.
+- Updated the product brief and README to describe and locate the skill.
 
 ## 2026-11-17
 - Redesigned the Home, About, and Journey pages with a dark navy visual system, responsive hero, profile placeholder, modern navigation, and improved timeline presentation.

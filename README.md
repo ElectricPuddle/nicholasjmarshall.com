@@ -19,14 +19,16 @@ This repo contains the static personal website for Nicholas J. Marshall. It is a
 │   ├── product-brief.md
 │   └── requirements.md
 ├── .github/
-│   └── copilot-instructions.md
+│   ├── copilot-instructions.md
+│   └── skills/
+│       └── update-site-content/
+│           └── SKILL.md
 ├── .gitignore
 ├── .nojekyll
 ├── CHANGELOG.md
 ├── CONTENT.md
 ├── README.md
 ├── AGENTS.md
-└── .github/skills/ (existing repo tooling, not edited by this task)
 ```
 
 ## Local preview

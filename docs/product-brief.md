@@ -55,12 +55,11 @@ Professional, clean, dark, and understated. The redesigned identity uses deep na
 ## 7. Content-update design (daily updates)
 - Each Journey entry, and each editable section, is a clearly labeled HTML block with start/end comment markers and a copy-paste template.
 - `CONTENT.md` documents every editable thing: where it lives, the template, and a worked example.
-- A library of ready-made update prompts for Copilot/Cursor (add a role, edit a win, replace the PDF, change the positioning line) lives in `/prompts/update/`.
 - After every update, the automated checks run and must pass before deploy.
 ## 7b. Skills and standing AI instructions
-- **Content Coach** (Claude skill): grills Nicholas, one question at a time, to turn his experience into outcome-focused content that recruiters want to click into and contact him about. Works from this brief.
-- **Update Site Content** (repo skill for Copilot/Cursor): asks for the latest content, collects every needed field, edits only the labeled blocks, runs the checks, updates the docs, and opens a pull request. Lives in the repo because only the coding tool can edit the site.
-- **Docs-currency rules** are not a skill. They are always-on instructions in `AGENTS.md` and `.github/copilot-instructions.md`, backed by the NFR-8 CI check and a PR template checklist. The drafts are in the project docs.
+- **Content Coach** (Claude skill): interviews Nicholas one question at a time to turn verified experience into outcome-focused content that recruiters want to click into and contact him about. Works from this brief.
+- **Interview and Update Site Content** (repo skill for Copilot/Cursor): interviews Nicholas about what's new, coaches him to surface evidence and outcomes without inventing claims, then updates only labeled blocks, runs checks, keeps affected docs current, and opens a pull request. Lives in the repo because only the coding tool can edit the site.
+- **Docs-currency rules** are always-on instructions in `AGENTS.md` and `.github/copilot-instructions.md`. Requirement IDs and their test mappings are maintained in `docs/requirements.md`.
 ## 8. Requirements and how each is tested
 Requirements and test mapping live in `docs/requirements.md`.
 
