@@ -39,6 +39,52 @@ Copy this template into a page and update the text inside the block:
 <!-- CONTENT:END id="journey-entry-template" -->
 ```
 
+## Home content blocks
+
+The Home page has four editable blocks in `index.html`. Keep each block's ID and surrounding page structure unchanged; edit only its marked content. The LinkedIn URL is a placeholder until Nicholas provides the real profile URL.
+
+### Home hero (`home-hero`)
+
+Update the positioning and introductory copy, the two call-to-action labels and destinations, or the LinkedIn link text and confirmed destination:
+
+```html
+<!-- CONTENT:START id="home-hero" -->
+<p class="eyebrow">Technical product owner</p>
+<h1 id="home-title">Nicholas J. Marshall</h1>
+<p class="hero-headline">Turning technology into <span>meaningful outcomes.</span></p>
+<p class="lead">[PLACEHOLDER] Introductory copy.</p>
+<div class="cta-group" role="group" aria-label="Primary actions">
+  <a class="button primary" href="journey.html">View my journey</a>
+  <a class="button secondary" href="mailto:placeholder@example.com">Get in touch</a>
+</div>
+<p><a href="https://www.linkedin.com/in/">LinkedIn [PLACEHOLDER]</a></p>
+<!-- CONTENT:END id="home-hero" -->
+```
+
+### Home introduction cards (`home-about`, `home-journey`, `home-contact`)
+
+Each card has a section label, heading, and editable paragraph. Preserve its unique ID and keep unconfirmed text marked with `[PLACEHOLDER]`.
+
+```html
+<!-- CONTENT:START id="home-about" -->
+<p class="section-label">About me</p>
+<h2>Short about heading.</h2>
+<p>[PLACEHOLDER] Short about copy.</p>
+<!-- CONTENT:END id="home-about" -->
+
+<!-- CONTENT:START id="home-journey" -->
+<p class="section-label">My journey</p>
+<h2>Short journey heading.</h2>
+<p>[PLACEHOLDER] Short journey copy.</p>
+<!-- CONTENT:END id="home-journey" -->
+
+<!-- CONTENT:START id="home-contact" -->
+<p class="section-label">Let's connect</p>
+<h2>Short contact heading.</h2>
+<p>[PLACEHOLDER] Short contact copy.</p>
+<!-- CONTENT:END id="home-contact" -->
+```
+
 ## Placeholder rule
 
 Any text that is not confirmed from the project brief starts with the exact string `[PLACEHOLDER]` so it can be found quickly in a search. This applies especially to short bio copy, home callouts, skills, awards, and timeline outcomes.

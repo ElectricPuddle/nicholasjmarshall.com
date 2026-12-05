@@ -36,6 +36,6 @@ Note: this site uses dev-only test tooling only; it is not a build step and neve
 
 | Date | Summary |
 |---|---|
+| 2026-12-05 | Confirmed FR-5's Home LinkedIn link and strengthened `tests/static/links.test.mjs` to require its labeled placeholder; corrected NFR-8 mapping to reflect its manual documentation review. |
 | 2026-11-13 | Initial requirement split from the product brief into a dedicated requirements file and scaffolded site docs. |
 | 2026-11-17 | Added the static and browser test suite, documented the dev-only tooling rule, and mapped the requirement checks to the real test files. |
-| 2026-12-05 | Corrected the NFR-8 test mapping to reflect its manual documentation review. |
