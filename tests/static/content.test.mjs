@@ -40,6 +40,17 @@ test('Editable blocks have matching IDs and valid journey metadata', () => {
     if (page === 'journey.html') {
       const entries = $('article.timeline-item');
       assert.ok(entries.length >= 1, `${page} must contain at least one journey entry`);
+      const endYears = entries.toArray().map((entry) => {
+        const meta = $(entry).find('.meta-line').text().trim();
+        const rangeEnd = meta.match(/\b(?:to|[-–])\s*(present|\d{4})\s*$/i)?.[1];
+        const endYear = rangeEnd ?? meta.match(/\b(\d{4})\s*$/)?.[1];
+
+        assert.ok(endYear, `Journey entry end year is missing or unrecognized: ${meta}`);
+        return endYear.toLowerCase() === 'present' ? Infinity : Number(endYear);
+      });
+
+      assert.deepEqual(endYears, [...endYears].sort((a, b) => b - a), 'Journey entries must be ordered newest first');
+
       for (const entry of entries.toArray()) {
         const $entry = $(entry);
         const heading = $entry.find('h2').text().trim();

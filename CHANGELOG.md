@@ -1,6 +1,8 @@
 # Changelog
 
 ## 2026-12-05
+- Added Nicholas-approved baseline copy for Home, About, and Journey; switched the Home hero contact CTA to LinkedIn and kept unpublished contact details as placeholders.
+- Ordered the Journey timeline newest first by end date and added a regression check.
 - Restored the required Home LinkedIn link with a marked placeholder, documented the editable Home content blocks, moved redesign colors into CSS design tokens, and fixed accessibility and CTA test issues exposed by the redesign.
 - Improved the site-content skill with an outcome-focused interview, publication-safety checks, and an approval step before edits.
 - Updated the product brief and README to describe and locate the skill.

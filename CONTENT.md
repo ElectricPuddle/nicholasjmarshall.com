@@ -41,7 +41,7 @@ Copy this template into a page and update the text inside the block:
 
 ## Home content blocks
 
-The Home page has four editable blocks in `index.html`. Keep each block's ID and surrounding page structure unchanged; edit only its marked content. The LinkedIn URL is a placeholder until Nicholas provides the real profile URL.
+The Home page has four editable blocks in `index.html`. Keep each block's ID and surrounding page structure unchanged; edit only its marked content. The LinkedIn profile is confirmed. Do not add a personal email address unless Nicholas explicitly approves it for publication.
 
 ### Home hero (`home-hero`)
 
@@ -52,14 +52,16 @@ Update the positioning and introductory copy, the two call-to-action labels and 
 <p class="eyebrow">Technical product owner</p>
 <h1 id="home-title">Nicholas J. Marshall</h1>
 <p class="hero-headline">Turning technology into <span>meaningful outcomes.</span></p>
-<p class="lead">[PLACEHOLDER] Introductory copy.</p>
+<p class="lead">Technical product owner who turns customer needs into shipped software, backed by a computer science degree and hands-on engineering experience.</p>
 <div class="cta-group" role="group" aria-label="Primary actions">
   <a class="button primary" href="journey.html">View my journey</a>
-  <a class="button secondary" href="mailto:placeholder@example.com">Get in touch</a>
+  <a class="button secondary" href="https://www.linkedin.com/in/nicholas-marshall4615">Connect on LinkedIn</a>
 </div>
-<p><a href="https://www.linkedin.com/in/">LinkedIn [PLACEHOLDER]</a></p>
+<p><a href="https://www.linkedin.com/in/nicholas-marshall4615">LinkedIn</a></p>
 <!-- CONTENT:END id="home-hero" -->
 ```
+
+The shared navigation and Home contact-card email links are outside editable blocks and remain placeholders. Do not edit them in a content-only update; resolving them requires a separate markup change before launch.
 
 ### Home introduction cards (`home-about`, `home-journey`, `home-contact`)
 

@@ -22,7 +22,7 @@ test('Navigation and CTAs have accessible tap sizes', async ({ page }) => {
   expect(primaryButton.width).toBeGreaterThanOrEqual(44);
   expect(primaryButton.height).toBeGreaterThanOrEqual(44);
 
-  const emailLink = await minDimension(page, '.cta-group a[href^="mailto:"]');
-  expect(emailLink.width).toBeGreaterThanOrEqual(44);
-  expect(emailLink.height).toBeGreaterThanOrEqual(44);
+  const secondaryCta = await minDimension(page, '.cta-group a[href="https://www.linkedin.com/in/nicholas-marshall4615"]');
+  expect(secondaryCta.width).toBeGreaterThanOrEqual(44);
+  expect(secondaryCta.height).toBeGreaterThanOrEqual(44);
 });
