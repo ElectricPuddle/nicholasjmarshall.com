@@ -59,11 +59,14 @@ test('All internal href and src values resolve correctly', () => {
   }
 });
 
-test('Home includes a clearly marked LinkedIn placeholder link', () => {
+test('Home includes the approved LinkedIn profile links without placeholder text', () => {
   const html = readFileSync(path.join(repoRoot, 'index.html'), 'utf8');
   const $ = cheerio.load(html);
-  const linkedin = $('a[href="https://www.linkedin.com/in/"]');
+  const linkedin = $('a[href="https://www.linkedin.com/in/nicholas-marshall4615"]');
 
-  assert.equal(linkedin.length, 1, 'Home must include one LinkedIn link');
-  assert.match(linkedin.text(), /\[PLACEHOLDER\]/, 'The LinkedIn profile URL must remain clearly marked as a placeholder');
+  assert.equal(linkedin.length, 2, 'Home must include the hero CTA and LinkedIn profile link');
+  assert.equal($('.cta-group a[href^="mailto:"]').length, 0, 'The hero CTA must not publish an email address');
+  for (const link of linkedin.toArray()) {
+    assert.doesNotMatch($(link).text(), /\[PLACEHOLDER\]/, 'The confirmed LinkedIn links must not be marked as placeholders');
+  }
 });

@@ -14,7 +14,7 @@ A personal professional site for recruiters and hiring managers. **Success test:
 - No blog, contact form, comments, or user accounts.
 - No phone number or street address on the site.
 - No custom analytics dashboard at launch (planned as a later phase).
-## 3. Positioning line (working draft, to refine together)
+## 3. Positioning line (confirmed)
 > Technical product owner who turns customer needs into shipped software, backed by a computer science degree and hands-on engineering experience.
  
 ## 4. Information architecture and content inventory
@@ -22,26 +22,26 @@ Navigation on every page: Home, About, Journey.
  
 **Home**
 - Name, positioning line
-- Primary call to action: **View Journey**
-- Secondary call to action: **Email me** (existing personal address, obfuscated against scrapers)
-- LinkedIn link
+- Primary call to action: **View my journey**
+- Secondary call to action: **Connect on LinkedIn** (approved profile)
+- No public email address; other email placeholders remain development-only pending explicit approval
 - Everything above must be visible without scrolling on a phone.
 **About**
-- Photo (with alt text), short bio (placeholder text for now)
+- Photo (with alt text), short confirmed bio
 - Education summary (Notre Dame, B.S. Computer Science, 2022)
-- Skills and awards: proposed here as a short list; to confirm
-- Link to the web resume PDF
+- Skills and honors: confirmed concise list
+- Link to a public-safe web resume PDF (deferred until Nicholas provides one)
 **Journey**
-- Short story intro (placeholder text for now)
+- Short story intro: "As a technical product owner, I work with people and lead developer teams to turn ideas into production capabilities. I enjoy the collaboration, and I keep the focus on accomplishing business objectives."
 - Timeline, newest first. Entries drafted from the resume:
-  - Ernst & Young, Boston, Senior Technology Consultant, Sept 2022 to present
-  - Lydonia Technologies, Needham, Sales Engineering Intern, 2021
-  - University of Notre Dame, Notre Dame, IN, B.S. Computer Science, 2022
+  - Ernst & Young, Boston, Technology Consultant, Sep 2022 to Aug 2024; Senior Technology Consultant, Aug 2024 to present
+  - University of Notre Dame, Notre Dame, IN, B.S. Computer Science, teaching assistant, and resident assistant, 2018 to 2022
+  - Lydonia Technologies, Needham, Sales Engineering Intern, May to Aug 2021
 - Each entry: organization, location, title, years, and 1 to 2 outcome-focused wins ("what value I delivered")
 ## 5. Content rules
 - Wins are written as outcomes (value delivered), not task lists.
 - No phone number or address anywhere, including the PDF.
-- Client names and figures: check what EY allows before publishing; default to unnamed clients and rounded or relative outcomes.
+- EY confidentiality: do not publish client information, project specifics, tools, or figures; keep work descriptions generic.
 - Placeholder text is allowed during development, but must be flagged in the file and removed before launch.
 - Tone: warm but concise.
 ## 6. Visual direction
@@ -64,15 +64,15 @@ Professional, clean, dark, and understated. The redesigned identity uses deep na
 Requirements and test mapping live in `docs/requirements.md`.
 
 ## 9. Risks and open items
-- **EY confidentiality:** confirm what can be published about client work.
-- **Phone number in the current resume:** use a separate web version without it.
-- **Email scraping:** personal address on a public page invites spam; obfuscation reduces but doesn't remove this. A custom-domain address is a later option.
+- **EY confidentiality:** publish only generic work descriptions; omit client information, project specifics, tools, and figures.
+- **Resume:** a public-safe PDF is deferred; never publish a phone number or street address.
+- **Contact:** email is not approved for publication; shared navigation and Home contact-card links remain placeholders and must be resolved before launch.
 - **Public repo:** GitHub Pages on the free plan requires a public repository, so all files and history are public. Never commit a phone number, secrets, or a PDF containing them; deleting later does not remove them from history.
 - **Visitor IP logging:** GitHub's docs say it logs visitors' IP addresses for Pages sites for security purposes. Reflect this in the privacy note.
 - **GitHub Pages limits:** no custom HTTP headers, so security hardening is meta-tag CSP only.
 - **AI checks in CI:** GitHub Models is a preview feature with changing quotas; treat as advisory.
 - **Analytics (Phase 7):** verify Cloudflare's current free limits and that a login gate is available on the free plan before building.
-- **Open content:** positioning line wording, skills and awards placement, photo, accent shade, short story text.
+- **Open content:** photo, accent shade, a public-safe resume, a future interests section, and the Sea Crest story. Email remains unpublished; shared email placeholders must be resolved before launch.
 ## 10. Done criteria
 No launch date. "Done" means: all functional and non-functional tests above pass, the 30-second test passes with 2 to 3 real people, placeholder text is gone, and the site is live at nicholasjmarshall.com over HTTPS.
  

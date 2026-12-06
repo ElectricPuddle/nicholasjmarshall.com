@@ -10,11 +10,11 @@ Note: this site uses dev-only test tooling only; it is not a build step and neve
 
 | ID | Requirement | Code test | AI test |
 |---|---|---|---|
-| FR-1 | Home shows name, positioning line, "View Journey" button, and email link in the first viewport | `tests/browser/first-viewport.spec.mjs` | 30-second test |
+| FR-1 | Home shows name, positioning line, "View my journey" button, and approved LinkedIn link in the first viewport | `tests/browser/first-viewport.spec.mjs` | 30-second test |
 | FR-2 | Nav to Home, About, Journey on every page | `tests/static/structure.test.mjs`, `tests/static/links.test.mjs`, `tests/browser/navigation.spec.mjs` | none |
 | FR-3 | Every Journey entry has org, location, title, years, and 1 to 2 wins; entries are ordered newest first | `tests/static/content.test.mjs` | Outcome-focus review of the wins |
 | FR-4 | About shows photo with alt text and short bio | `tests/static/content.test.mjs` | Content check vs brief |
-| FR-5 | Email and LinkedIn links work | `tests/static/links.test.mjs` | none |
+| FR-5 | Contact links use approved destinations; LinkedIn is available, and email is published only with explicit approval | `tests/static/links.test.mjs` | none |
 | FR-6 | Resume PDF downloads and contains no phone number | `tests/static/privacy.test.mjs` | none |
 | FR-7 | No phone number or street address anywhere on the site | `tests/static/privacy.test.mjs` | Diff review |
 | FR-8 | No placeholder text at launch | `tests/static/placeholders.test.mjs` | none |
@@ -36,6 +36,6 @@ Note: this site uses dev-only test tooling only; it is not a build step and neve
 
 | Date | Summary |
 |---|---|
-| 2026-12-05 | Confirmed FR-5's Home LinkedIn link and strengthened `tests/static/links.test.mjs` to require its labeled placeholder; corrected NFR-8 mapping and added a newest-first Journey order check to FR-3. |
+| 2026-12-05 | Confirmed FR-5's approved LinkedIn destination and email-publication rule; corrected NFR-8 mapping and added a newest-first Journey order check to FR-3. |
 | 2026-11-13 | Initial requirement split from the product brief into a dedicated requirements file and scaffolded site docs. |
 | 2026-11-17 | Added the static and browser test suite, documented the dev-only tooling rule, and mapped the requirement checks to the real test files. |
